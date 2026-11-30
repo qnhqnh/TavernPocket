@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TavernPocket" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/tp_accent</item>
+        <item name="colorOnPrimary">#1A1204</item>
+        <item name="colorSurface">@color/tp_surface</item>
+        <item name="colorOnSurface">@color/tp_text_primary</item>
+        <item name="android:windowBackground">@color/tp_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.TavernPocket.BottomSheet</item>
+    </style>
+
+    <style name="ThemeOverlay.TavernPocket.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.TavernPocket.BottomSheet</item>
+    </style>
+
+    <style name="Widget.TavernPocket.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@color/tp_surface</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.TavernPocket.TopRounded</item>
+    </style>
+
+    <style name="ShapeAppearance.TavernPocket.TopRounded" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">24dp</item>
+        <item name="cornerSizeTopRight">24dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">酒馆口袋</string>
+    <string name="keep_alive_channel_name">酒馆后台保活</string>
+    <string name="keep_alive_channel_desc">在后台保持酒馆网络流式输出与插件本地模型任务不断流</string>
+    <string name="keep_alive_notif_title">酒馆口袋 · 后台保活中</string>
+    <string name="keep_alive_notif_text">正在维持 AI 流式输出与插件任务，点击返回酒馆</string>
+    <string name="keep_alive_stop_action">关闭保活</string>
+    <string name="waiting_title">酒馆口袋</string>
+    <string name="waiting_subtitle">正在等待本地酒馆服务就绪…</string>
+    <string name="waiting_hint">检测到端口就绪后将自动进入全屏界面</string>
+    <string name="btn_retry_now">立即重连</string>
+    <string name="btn_edit_url">修改地址</string>
+</resources>
